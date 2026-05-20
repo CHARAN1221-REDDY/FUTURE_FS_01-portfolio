@@ -1,0 +1,327 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#020617;
+    color:white;
+}
+
+/* Navbar */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:#0f172a;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    color:#38bdf8;
+    font-size:28px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+/* Home */
+
+.home{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 10%;
+    flex-wrap:wrap;
+}
+
+.home-text{
+    max-width:600px;
+}
+
+.home-text h1{
+    font-size:65px;
+    color:#38bdf8;
+}
+
+.home-text h2{
+    margin:15px 0;
+}
+
+.home-text p{
+    margin:25px 0;
+    line-height:1.8;
+    color:#cbd5e1;
+}
+
+.buttons{
+    display:flex;
+    gap:20px;
+}
+
+button{
+    padding:14px 28px;
+    border:none;
+    border-radius:8px;
+    background:#38bdf8;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-4px);
+}
+
+.secondary-btn{
+    background:transparent;
+    border:2px solid #38bdf8;
+}
+
+.home-image img{
+    width:380px;
+}
+
+/* Sections */
+
+section{
+    padding:100px 10%;
+}
+
+section h1{
+    text-align:center;
+    margin-bottom:50px;
+    color:#38bdf8;
+    font-size:40px;
+}
+
+/* About */
+
+.about p{
+    max-width:900px;
+    margin:auto;
+    line-height:2;
+    text-align:center;
+    color:#cbd5e1;
+}
+
+/* Education */
+
+.edu-box{
+    display:flex;
+    gap:25px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.edu-card{
+    background:#0f172a;
+    padding:30px;
+    width:320px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.edu-card h2{
+    margin-bottom:15px;
+}
+
+/* Skills */
+
+.skills-box{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    background:#0f172a;
+    padding:20px 35px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.card:hover{
+    background:#38bdf8;
+    transform:translateY(-5px);
+}
+
+/* Projects */
+
+.project-container{
+    display:flex;
+    justify-content:center;
+}
+
+.project-card{
+    width:420px;
+    background:#0f172a;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.project-card img{
+    width:120px;
+    margin-bottom:20px;
+}
+
+.project-card p{
+    line-height:1.8;
+    color:#cbd5e1;
+    margin:20px 0;
+}
+
+.tech-stack span{
+    display:inline-block;
+    background:#38bdf8;
+    padding:8px 15px;
+    border-radius:20px;
+    margin:5px;
+    font-size:14px;
+}
+
+/* Certifications */
+
+.cert-box{
+    display:flex;
+    justify-content:center;
+}
+
+.cert-card{
+    background:#0f172a;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+}
+
+/* Strengths */
+
+.strength-box{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.strength-card{
+    background:#0f172a;
+    padding:20px 30px;
+    border-radius:10px;
+}
+
+/* Languages */
+
+.lang-box{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.lang-card{
+    background:#0f172a;
+    padding:20px 30px;
+    border-radius:10px;
+}
+
+/* Contact */
+
+form{
+    max-width:600px;
+    margin:auto;
+}
+
+form input,
+form textarea{
+    width:100%;
+    padding:16px;
+    margin-bottom:20px;
+    border:none;
+    border-radius:8px;
+    background:#0f172a;
+    color:white;
+}
+
+form textarea{
+    height:160px;
+}
+
+.contact-info{
+    margin-top:30px;
+    text-align:center;
+    line-height:2;
+}
+
+/* Footer */
+
+footer{
+    background:#0f172a;
+    padding:25px;
+    text-align:center;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        margin-top:15px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .home{
+        text-align:center;
+        justify-content:center;
+        padding-top:80px;
+    }
+
+    .home-text h1{
+        font-size:45px;
+    }
+
+    .buttons{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .home-image img{
+        width:280px;
+        margin-top:40px;
+    }
+
+    .project-card{
+        width:100%;
+    }
+
+}
