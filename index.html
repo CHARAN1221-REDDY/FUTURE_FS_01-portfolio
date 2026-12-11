@@ -1,297 +1,360 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b16">
+  <meta name="description" content="Charan Reddy — Developer, programmer and AI enthusiast. Explore my projects, skills and journey.">
+  <title>Charan Reddy | Developer Portfolio</title>
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>V. Charan Swamy Reddy | Portfolio</title>
-
-    <link rel="stylesheet" href="style.css">
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navbar -->
+  <div class="background-glow glow-one"></div>
+  <div class="background-glow glow-two"></div>
+  <div class="grid-overlay"></div>
 
-    <nav>
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <a href="#home" class="logo">CHARAN<span>.</span></a>
 
-        <h1 class="logo">Charan.dev</h1>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
 
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Project</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact" class="nav-contact">Let's Talk ↗</a>
     </nav>
+  </header>
 
-    <!-- Home -->
+  <main>
 
-    <section id="home" class="home">
-
-        <div class="home-text">
-
-            <h3>Hello, I'm</h3>
-
-            <h1>V. Charan Swamy Reddy</h1>
-
-            <h2>Computer Science Engineering Student</h2>
-
-            <p>
-                Passionate about software development, web technologies,
-                AI-powered applications, and building efficient,
-                scalable digital solutions.
-            </p>
-
-            <div class="buttons">
-
-                <a href="#projects">
-                    <button>View Project</button>
-                </a>
-
-                <a href="resume.pdf" download>
-                    <button class="secondary-btn">Download Resume</button>
-                </a>
-
-            </div>
-
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-content reveal">
+        <div class="availability">
+          <span class="pulse-dot"></span>
+          OPEN TO OPPORTUNITIES
         </div>
 
-        <div class="home-image">
+        <p class="eyebrow">HELLO, I'M</p>
 
-            <img src="https://cdn-icons-png.flaticon.com/512/4140/4140047.png">
+        <h1>Charan<br><span class="gradient-text">Reddy.</span></h1>
 
-        </div>
+        <h2 class="hero-role">
+          I am a <span id="typingText">Developer</span><span class="cursor">|</span>
+        </h2>
 
-    </section>
-
-    <!-- About -->
-
-    <section id="about" class="about">
-
-        <h1>About Me</h1>
-
-        <p>
-            I am a Computer Science Engineering student at GITAM University,
-            Telangana. I enjoy creating modern websites, solving programming
-            problems, and developing innovative applications using web
-            technologies and Artificial Intelligence.
-            I am highly interested in Full Stack Development,
-            Machine Learning integration, and responsive UI design.
+        <p class="hero-description">
+          I build digital experiences, explore emerging technologies
+          and turn creative ideas into meaningful solutions.
+          Welcome to my digital space.
         </p>
 
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">Explore Projects ↗</a>
+          <a href="assets/Charan-Resume.pdf" class="btn btn-outline" download>Download CV ↓</a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/charan1221-reddy" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="mailto:YOUR_EMAIL@gmail.com">Email ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="profile-frame">
+          <img src="assets/charan.jpg" alt="Portrait of Charan Reddy">
+        </div>
+
+        <div class="floating-card card-top">
+          <span class="card-icon">✦</span>
+          <div>
+            <strong>Creative Mind</strong>
+            <small>Building & Exploring</small>
+          </div>
+        </div>
+
+        <div class="floating-card card-bottom">
+          <span class="code-icon">&lt;/&gt;</span>
+          <div>
+            <strong>Developer</strong>
+            <small>Always Learning</small>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator">
+        <span></span> SCROLL TO EXPLORE
+      </a>
     </section>
 
-    <!-- Education -->
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="section-heading reveal">
+        <span class="section-label">01 / ABOUT ME</span>
+        <h2>A little about <span class="gradient-text">myself.</span></h2>
+      </div>
 
-    <section id="education" class="education">
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h3>Curiosity drives<br>my creativity.</h3>
+          <p>
+            I'm Charan Reddy, a technology enthusiast passionate about
+            software development, programming and artificial intelligence.
+          </p>
+          <p>
+            I enjoy learning new technologies, solving problems and
+            developing projects that combine creativity with practical
+            applications.
+          </p>
+          <p>
+            My journey is about continuous learning, experimentation
+            and turning ideas into working solutions.
+          </p>
+          <a href="#contact" class="text-link">Let's connect <span>↗</span></a>
+        </div>
 
-        <h1>Education</h1>
+        <div class="about-stats reveal">
+          <div class="stat-card">
+            <span class="stat-symbol">⌘</span>
+            <h3>Development</h3>
+            <p>Creating practical digital solutions.</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-symbol">◈</span>
+            <h3>Technology</h3>
+            <p>Exploring modern tools and technologies.</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-symbol">✧</span>
+            <h3>Innovation</h3>
+            <p>Turning creative ideas into projects.</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-symbol">↗</span>
+            <h3>Growth</h3>
+            <p>Learning something new every day.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        <div class="edu-box">
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="section-heading reveal">
+        <span class="section-label">02 / MY TOOLKIT</span>
+        <h2>Technologies I <span class="gradient-text">work with.</span></h2>
+        <p>My current technical toolkit and areas of exploration.</p>
+      </div>
 
-            <div class="edu-card">
+      <div class="skills-grid">
+        <div class="skill-card reveal"><span>Py</span><h3>Python</h3><small>Programming</small></div>
+        <div class="skill-card reveal"><span>JS</span><h3>JavaScript</h3><small>Web Development</small></div>
+        <div class="skill-card reveal"><span>HT</span><h3>HTML5</h3><small>Web Structure</small></div>
+        <div class="skill-card reveal"><span>CS</span><h3>CSS3</h3><small>Web Design</small></div>
+        <div class="skill-card reveal"><span>C</span><h3>C Programming</h3><small>Programming</small></div>
+        <div class="skill-card reveal"><span>SQL</span><h3>SQL</h3><small>Database Basics</small></div>
+        <div class="skill-card reveal"><span>Fl</span><h3>Flask</h3><small>Backend</small></div>
+        <div class="skill-card reveal"><span>Git</span><h3>Git & GitHub</h3><small>Version Control</small></div>
+      </div>
+    </section>
 
-                <h2>B.Tech - Computer Science Engineering</h2>
+    <!-- PROJECTS -->
+    <section class="section projects-section" id="projects">
+      <div class="section-heading reveal">
+        <span class="section-label">03 / SELECTED WORK</span>
+        <h2>Things I've <span class="gradient-text">created.</span></h2>
+        <p>A collection of projects, experiments and ideas.</p>
+      </div>
 
-                <p>GITAM Deemed to be University, Telangana</p>
+      <div class="projects-grid">
 
-                <span>Expected Graduation: 2027</span>
-
+        <article class="project-card reveal">
+          <div class="project-visual project-purple">
+            <span class="project-number">01</span>
+            <div class="project-symbol">✳</div>
+            <span class="project-category">AI / MACHINE LEARNING</span>
+          </div>
+          <div class="project-info">
+            <h3>HeartMatrix AI</h3>
+            <p>An AI-based application exploring machine learning
+              for health-related prediction and analysis.</p>
+            <div class="tech-tags">
+              <span>Python</span><span>Flask</span><span>ML</span>
             </div>
-
-            <div class="edu-card">
-
-                <h2>Intermediate (MPC)</h2>
-
-                <p>Narayana JR College, Proddatur</p>
-
-                <span>Completed: 2023</span>
-
+            <div class="project-links">
+              <a href="YOUR_HEARTMATRIX_DEMO_URL" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+              <a href="YOUR_HEARTMATRIX_GITHUB_URL" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
             </div>
+          </div>
+        </article>
 
-            <div class="edu-card">
-
-                <h2>SSC</h2>
-
-                <p>Sri Chaitanya Techno High School</p>
-
-                <span>Completed: 2021</span>
-
+        <article class="project-card reveal">
+          <div class="project-visual project-blue">
+            <span class="project-number">02</span>
+            <div class="project-symbol">▣</div>
+            <span class="project-category">WEB DEVELOPMENT</span>
+          </div>
+          <div class="project-info">
+            <h3>Mini CRM</h3>
+            <p>A mini customer relationship management project
+              designed to organize and manage customer information.</p>
+            <div class="tech-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
             </div>
-
-        </div>
-
-    </section>
-
-    <!-- Skills -->
-
-    <section id="skills" class="skills">
-
-        <h1>Skills</h1>
-
-        <div class="skills-box">
-
-            <div class="card">HTML</div>
-            <div class="card">CSS</div>
-            <div class="card">JavaScript</div>
-            <div class="card">Python</div>
-            <div class="card">C Programming</div>
-            <div class="card">Responsive Web Design</div>
-            <div class="card">Node.js</div>
-            <div class="card">SQL</div>
-            <div class="card">APIs</div>
-            <div class="card">Git & GitHub</div>
-            <div class="card">VS Code</div>
-            <div class="card">UI Debugging</div>
-
-        </div>
-
-    </section>
-
-    <!-- Project -->
-
-    <section id="projects" class="projects">
-
-        <h1>Featured Project</h1>
-
-        <div class="project-container">
-
-            <div class="project-card">
-
-                <img src="https://cdn-icons-png.flaticon.com/512/2966/2966486.png">
-
-                <h2>HeartMatrix AI</h2>
-
-                <p>
-                    HeartMatrix AI is an AI-powered heart disease risk
-                    prediction platform that provides instant health analysis,
-                    personalized recommendations, diet suggestions,
-                    and exercise guidance using Machine Learning.
-                </p>
-
-                <div class="tech-stack">
-
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                    <span>Python</span>
-                    <span>Flask</span>
-                    <span>Machine Learning</span>
-
-                </div>
-
-                <a href="https://attached-assets--charaniam1221.replit.app" target="_blank">
-
-                    <button>Live Demo</button>
-
-                </a>
-
+            <div class="project-links">
+              <a href="YOUR_CRM_DEMO_URL" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+              <a href="YOUR_CRM_GITHUB_URL" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
             </div>
+          </div>
+        </article>
 
-        </div>
-
-    </section>
-
-    <!-- Certifications -->
-
-    <section class="certifications">
-
-        <h1>Certifications</h1>
-
-        <div class="cert-box">
-
-            <div class="cert-card">
-
-                <h2>Exploring Networking with Cisco Packet Tracer</h2>
-
-                <p>Cisco Networking Academy</p>
-
+        <article class="project-card reveal">
+          <div class="project-visual project-pink">
+            <span class="project-number">03</span>
+            <div class="project-symbol">◉</div>
+            <span class="project-category">PERSONAL BRANDING</span>
+          </div>
+          <div class="project-info">
+            <h3>Personal Portfolio</h3>
+            <p>A personal website showcasing my technical skills,
+              development journey and projects.</p>
+            <div class="tech-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
             </div>
+            <div class="project-links">
+              <a href="https://charan1221-reddy.github.io/FUTURE_FS_01-portfolio/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+              <a href="https://github.com/charan1221-reddy/FUTURE_FS_01-portfolio" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+            </div>
+          </div>
+        </article>
 
-        </div>
+        <article class="project-card reveal">
+          <div class="project-visual project-green">
+            <span class="project-number">04</span>
+            <div class="project-symbol">⌬</div>
+            <span class="project-category">AI / RESEARCH</span>
+          </div>
+          <div class="project-info">
+            <h3>Trustworthy AI Capstone</h3>
+            <p>A research-oriented project exploring responsibility-aware
+              learning, model agreement and human verification.</p>
+            <div class="tech-tags">
+              <span>Python</span><span>LLM</span><span>LoRA</span>
+            </div>
+            <div class="project-links">
+              <a href="YOUR_CAPSTONE_GITHUB_URL" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+            </div>
+          </div>
+        </article>
 
+      </div>
     </section>
 
-    <!-- Strengths -->
+    <!-- JOURNEY -->
+    <section class="section" id="journey">
+      <div class="section-heading reveal">
+        <span class="section-label">04 / MY JOURNEY</span>
+        <h2>Learning. Building. <span class="gradient-text">Growing.</span></h2>
+      </div>
 
-    <section class="strengths">
+      <div class="timeline">
 
-        <h1>Strengths</h1>
-
-        <div class="strength-box">
-
-            <div class="strength-card">Quick Learner</div>
-            <div class="strength-card">Problem Solving</div>
-            <div class="strength-card">Attention to Detail</div>
-            <div class="strength-card">Team Collaboration</div>
-            <div class="strength-card">Self Motivated</div>
-
+        <div class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <div class="timeline-content">
+            <span class="timeline-date">ACADEMIC JOURNEY</span>
+            <h3>B.Tech — GITAM University</h3>
+            <p>Building a foundation in technology, programming
+              and software development.</p>
+          </div>
         </div>
 
-    </section>
-
-    <!-- Languages -->
-
-    <section class="languages">
-
-        <h1>Languages</h1>
-
-        <div class="lang-box">
-
-            <div class="lang-card">English</div>
-            <div class="lang-card">Telugu</div>
-            <div class="lang-card">Hindi</div>
-
+        <div class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <div class="timeline-content">
+            <span class="timeline-date">PRACTICAL EXPERIENCE</span>
+            <h3>Internships & Projects</h3>
+            <p>Exploring real-world development workflows and
+              strengthening practical technical skills.</p>
+          </div>
         </div>
 
-    </section>
-
-    <!-- Contact -->
-
-    <section id="contact" class="contact">
-
-        <h1>Contact Me</h1>
-
-        <form>
-
-            <input type="text" placeholder="Your Name">
-
-            <input type="email" placeholder="Your Email">
-
-            <textarea placeholder="Your Message"></textarea>
-
-            <button type="submit">Send Message</button>
-
-        </form>
-
-        <div class="contact-info">
-
-            <p>Email: charaniam1221@gmail.com</p>
-
-            <p>Phone: 9059849230</p>
-
+        <div class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <div class="timeline-content">
+            <span class="timeline-date">CURRENT FOCUS</span>
+            <h3>Software & AI Development</h3>
+            <p>Building projects, exploring AI technologies
+              and continuously improving my skills.</p>
+          </div>
         </div>
 
+      </div>
     </section>
 
-    <!-- Footer -->
+    <!-- CERTIFICATIONS -->
+    <section class="section" id="certifications">
+      <div class="section-heading reveal">
+        <span class="section-label">05 / ACHIEVEMENTS</span>
+        <h2>Learning beyond <span class="gradient-text">classrooms.</span></h2>
+      </div>
 
-    <footer>
+      <div class="certificate-box reveal">
+        <div class="certificate-icon">✧</div>
+        <div>
+          <h3>Certifications & Learning</h3>
+          <p>Professional courses, technical certifications and
+            continuous learning achievements.</p>
+          <a href="YOUR_CERTIFICATE_LINK" target="_blank" rel="noopener noreferrer" class="text-link">View Certificate ↗</a>
+        </div>
+      </div>
+      <!-- Duplicate certificate-box for additional verified certificates -->
+    </section>
 
-        <p>© 2026 V. Charan Swamy Reddy | All Rights Reserved</p>
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="contact-content reveal">
+        <span class="section-label">06 / GET IN TOUCH</span>
+        <h2>Have an idea?<br><span class="gradient-text">Let's build it.</span></h2>
+        <p>I'm always interested in connecting with people,
+          exploring opportunities and building something meaningful.</p>
 
-    </footer>
+        <a href="mailto:YOUR_EMAIL@gmail.com" class="btn btn-primary">Let's Talk ↗</a>
 
-<script src="script.js"></script>
+        <div class="contact-socials">
+          <a href="https://github.com/charan1221-reddy" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="mailto:YOUR_EMAIL@gmail.com">Email</a>
+        </div>
+      </div>
+    </section>
 
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <a href="#home" class="logo">CHARAN<span>.</span></a>
+    <p>Designed & built with curiosity by Charan Reddy © <span id="year"></span></p>
+    <a href="#home" class="back-top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
